@@ -178,7 +178,7 @@ const Dashboard = () => {
           activities: activitiesData,
           departmentStats: departmentStatsData,
         });
-      } catch (err) {
+      } catch {
         setState((prev) => ({
           ...prev,
           loading: false,
@@ -278,7 +278,7 @@ const Dashboard = () => {
                 className="dashboard-metric carbon-card"
               >
                 <div className="dashboard-metric-header carbon-flex carbon-justify-between carbon-items-start">
-                  <div className="flex-1">
+                  <div style={{ flex: 1 }}>
                     <p className="dashboard-metric-label carbon-type-body-01 carbon-text-secondary">
                       {stat.title}
                     </p>
@@ -396,7 +396,7 @@ const Dashboard = () => {
                   <div className={`dashboard-activity-avatar carbon-avatar carbon-avatar-sm ${iconClass}`}>
                     <ActivityIcon size={16} />
                   </div>
-                  <div className="dashboard-activity-content flex-1">
+                  <div className="dashboard-activity-content" style={{ flex: 1 }}>
                     <p className="carbon-type-body-01 carbon-text-primary">{activity.title}</p>
                     <span className="carbon-type-label-01 carbon-text-tertiary">{activity.description}</span>
                   </div>

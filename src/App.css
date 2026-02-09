@@ -1314,3 +1314,266 @@ body {
     gap: 2.5rem;
   }
 }
+
+/* ============================================
+   首页组件样式 - Homepage Component Styles
+   ============================================ */
+
+/* 首页主区域 */
+.homepage-section {
+  padding: 2rem;
+  min-height: calc(100vh - 80px);
+}
+
+.homepage-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* 首页欢迎区域 */
+.homepage-welcome {
+  text-align: center;
+  padding: 3rem 2rem;
+  background-color: var(--carbon-bg-primary);
+  border-radius: 8px;
+  margin-bottom: 2rem;
+  box-shadow: 0 1px 3px var(--carbon-shadow);
+}
+
+.homepage-welcome h1 {
+  font-size: 2rem;
+  font-weight: 400;
+  color: var(--carbon-text-primary);
+  margin-bottom: 1rem;
+}
+
+.homepage-welcome p {
+  font-size: 1.125rem;
+  color: var(--carbon-text-secondary);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* 首页统计卡片区域 */
+.homepage-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+/* 首页统计卡片 */
+.homepage-stat-card {
+  background-color: var(--carbon-bg-primary);
+  border: 1px solid var(--carbon-border-subtle);
+  border-radius: 6px;
+  padding: 1.5rem;
+  transition: box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.homepage-stat-card:hover {
+  box-shadow: 0 2px 6px var(--carbon-shadow);
+  border-color: var(--carbon-interactive-primary);
+}
+
+.homepage-stat-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: var(--carbon-bg-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+  color: var(--carbon-interactive-primary);
+}
+
+.homepage-stat-value {
+  font-size: 2rem;
+  font-weight: 600;
+  color: var(--carbon-text-primary);
+  margin-bottom: 0.25rem;
+}
+
+.homepage-stat-label {
+  font-size: 0.875rem;
+  color: var(--carbon-text-secondary);
+}
+
+/* 首页功能区域 */
+.homepage-features {
+  background-color: var(--carbon-bg-primary);
+  border-radius: 8px;
+  padding: 2rem;
+  box-shadow: 0 1px 3px var(--carbon-shadow);
+}
+
+.homepage-features h2 {
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: var(--carbon-text-primary);
+  margin-bottom: 1.5rem;
+}
+
+.homepage-features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+/* 首页功能卡片 */
+.homepage-feature-card {
+  display: flex;
+  gap: 1rem;
+  padding: 1.25rem;
+  border: 1px solid var(--carbon-border-subtle);
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.homepage-feature-card:hover {
+  background-color: var(--carbon-bg-secondary);
+  border-color: var(--carbon-interactive-primary);
+}
+
+.homepage-feature-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 6px;
+  background-color: var(--carbon-bg-interactive);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--carbon-text-inverse);
+  flex-shrink: 0;
+}
+
+.homepage-feature-content h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--carbon-text-primary);
+  margin-bottom: 0.25rem;
+}
+
+.homepage-feature-content p {
+  font-size: 0.875rem;
+  color: var(--carbon-text-secondary);
+  line-height: 1.4;
+}
+
+/* 首页操作区域 */
+.homepage-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+/* 首页最近活动 */
+.homepage-recent-activity {
+  background-color: var(--carbon-bg-primary);
+  border-radius: 8px;
+  padding: 2rem;
+  margin-top: 2rem;
+  box-shadow: 0 1px 3px var(--carbon-shadow);
+}
+
+.homepage-recent-activity h2 {
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: var(--carbon-text-primary);
+  margin-bottom: 1.5rem;
+}
+
+.homepage-activity-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.homepage-activity-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  border: 1px solid var(--carbon-border-subtle);
+  border-radius: 6px;
+  transition: background-color 0.15s ease;
+}
+
+.homepage-activity-item:hover {
+  background-color: var(--carbon-bg-secondary);
+}
+
+.homepage-activity-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.homepage-activity-icon.add {
+  background-color: var(--carbon-success);
+  color: var(--carbon-text-inverse);
+}
+
+.homepage-activity-icon.update {
+  background-color: var(--carbon-interactive-primary);
+  color: var(--carbon-text-inverse);
+}
+
+.homepage-activity-icon.delete {
+  background-color: var(--carbon-danger);
+  color: var(--carbon-text-inverse);
+}
+
+.homepage-activity-content {
+  flex: 1;
+}
+
+.homepage-activity-content p {
+  font-size: 0.9375rem;
+  color: var(--carbon-text-primary);
+  margin-bottom: 0.25rem;
+}
+
+.homepage-activity-content span {
+  font-size: 0.75rem;
+  color: var(--carbon-text-tertiary);
+}
+
+/* 首页响应式 */
+@media (max-width: 768px) {
+  .homepage-section {
+    padding: 1rem;
+  }
+
+  .homepage-welcome {
+    padding: 2rem 1rem;
+  }
+
+  .homepage-welcome h1 {
+    font-size: 1.5rem;
+  }
+
+  .homepage-stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .homepage-features-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .homepage-actions {
+    flex-direction: column;
+  }
+
+  .homepage-actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+}

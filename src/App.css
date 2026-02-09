@@ -1577,3 +1577,422 @@ body {
     justify-content: center;
   }
 }
+
+/* ============================================
+   仪表板组件样式 - Dashboard Component Styles
+   ============================================ */
+
+/* 仪表板主区域 */
+.dashboard-section {
+  padding: 2rem;
+  min-height: calc(100vh - 80px);
+}
+
+.dashboard-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* 仪表板标题区域 */
+.dashboard-header {
+  margin-bottom: 2rem;
+}
+
+.dashboard-header h1 {
+  font-size: 1.75rem;
+  font-weight: 400;
+  color: var(--carbon-text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.dashboard-header p {
+  font-size: 1rem;
+  color: var(--carbon-text-secondary);
+}
+
+/* 仪表板指标卡片网格 */
+.dashboard-metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+/* 仪表板指标卡片 */
+.dashboard-metric {
+  background-color: var(--carbon-bg-primary);
+  border: 1px solid var(--carbon-border-subtle);
+  border-radius: 6px;
+  padding: 1.5rem;
+  transition: box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.dashboard-metric:hover {
+  box-shadow: 0 2px 6px var(--carbon-shadow);
+  border-color: var(--carbon-interactive-primary);
+}
+
+.dashboard-metric-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.dashboard-metric-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: var(--carbon-bg-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--carbon-interactive-primary);
+}
+
+.dashboard-metric-icon.success {
+  background-color: rgba(25, 128, 56, 0.1);
+  color: var(--carbon-success);
+}
+
+.dashboard-metric-icon.warning {
+  background-color: rgba(241, 194, 27, 0.1);
+  color: #f1c21b;
+}
+
+.dashboard-metric-icon.danger {
+  background-color: rgba(218, 30, 40, 0.1);
+  color: var(--carbon-danger);
+}
+
+.dashboard-metric-trend {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+}
+
+.dashboard-metric-trend.up {
+  background-color: rgba(25, 128, 56, 0.1);
+  color: var(--carbon-success);
+}
+
+.dashboard-metric-trend.down {
+  background-color: rgba(218, 30, 40, 0.1);
+  color: var(--carbon-danger);
+}
+
+.dashboard-metric-value {
+  font-size: 2rem;
+  font-weight: 600;
+  color: var(--carbon-text-primary);
+  margin-bottom: 0.25rem;
+  line-height: 1.2;
+}
+
+.dashboard-metric-label {
+  font-size: 0.875rem;
+  color: var(--carbon-text-secondary);
+}
+
+/* 仪表板图表区域 */
+.dashboard-charts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+/* 仪表板图表卡片 */
+.dashboard-chart-card {
+  background-color: var(--carbon-bg-primary);
+  border: 1px solid var(--carbon-border-subtle);
+  border-radius: 6px;
+  padding: 1.5rem;
+}
+
+.dashboard-chart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.dashboard-chart-header h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--carbon-text-primary);
+}
+
+.dashboard-chart-legend {
+  display: flex;
+  gap: 1rem;
+}
+
+.dashboard-legend-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.75rem;
+  color: var(--carbon-text-secondary);
+}
+
+.dashboard-legend-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.dashboard-chart-body {
+  height: 250px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-around;
+  gap: 0.5rem;
+  padding: 1rem 0;
+}
+
+.dashboard-chart-bar {
+  flex: 1;
+  max-width: 40px;
+  background-color: var(--carbon-interactive-primary);
+  border-radius: 4px 4px 0 0;
+  transition: height 0.3s ease;
+  position: relative;
+}
+
+.dashboard-chart-bar:hover {
+  background-color: var(--carbon-interactive-primary-hover);
+}
+
+.dashboard-chart-bar::after {
+  content: attr(data-value);
+  position: absolute;
+  top: -24px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 0.75rem;
+  color: var(--carbon-text-primary);
+  opacity: 0;
+  transition: opacity 0.15s ease;
+}
+
+.dashboard-chart-bar:hover::after {
+  opacity: 1;
+}
+
+/* 仪表板最近活动 */
+.dashboard-activity-section {
+  background-color: var(--carbon-bg-primary);
+  border: 1px solid var(--carbon-border-subtle);
+  border-radius: 6px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.dashboard-activity-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.dashboard-activity-header h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--carbon-text-primary);
+}
+
+.dashboard-activity-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.dashboard-activity-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  border: 1px solid var(--carbon-border-subtle);
+  border-radius: 6px;
+  transition: background-color 0.15s ease;
+}
+
+.dashboard-activity-item:hover {
+  background-color: var(--carbon-bg-secondary);
+}
+
+.dashboard-activity-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: var(--carbon-bg-tertiary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--carbon-interactive-primary);
+  flex-shrink: 0;
+}
+
+.dashboard-activity-content {
+  flex: 1;
+}
+
+.dashboard-activity-content p {
+  font-size: 0.9375rem;
+  color: var(--carbon-text-primary);
+  margin-bottom: 0.25rem;
+}
+
+.dashboard-activity-content span {
+  font-size: 0.75rem;
+  color: var(--carbon-text-tertiary);
+}
+
+.dashboard-activity-action {
+  padding: 0.375rem 0.75rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.dashboard-activity-action.view {
+  background-color: var(--carbon-bg-secondary);
+  color: var(--carbon-interactive-primary);
+  border: none;
+}
+
+.dashboard-activity-action.view:hover {
+  background-color: var(--carbon-interactive-primary);
+  color: var(--carbon-text-inverse);
+}
+
+/* 仪表板快速操作 */
+.dashboard-quick-actions {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.dashboard-quick-action {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem;
+  background-color: var(--carbon-bg-primary);
+  border: 1px solid var(--carbon-border-subtle);
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.dashboard-quick-action:hover {
+  background-color: var(--carbon-bg-secondary);
+  border-color: var(--carbon-interactive-primary);
+}
+
+.dashboard-quick-action-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 6px;
+  background-color: var(--carbon-bg-interactive);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--carbon-text-inverse);
+  flex-shrink: 0;
+}
+
+.dashboard-quick-action span {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--carbon-text-primary);
+}
+
+/* 仪表板表格区域 */
+.dashboard-table-card {
+  background-color: var(--carbon-bg-primary);
+  border: 1px solid var(--carbon-border-subtle);
+  border-radius: 6px;
+  overflow: hidden;
+  margin-bottom: 2rem;
+}
+
+.dashboard-table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.25rem 1.5rem;
+  border-bottom: 1px solid var(--carbon-border-subtle);
+}
+
+.dashboard-table-header h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--carbon-text-primary);
+}
+
+.dashboard-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.dashboard-table th {
+  padding: 1rem 1.5rem;
+  text-align: left;
+  font-weight: 600;
+  color: var(--carbon-text-primary);
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  background-color: var(--carbon-bg-secondary);
+  border-bottom: 1px solid var(--carbon-border-subtle);
+}
+
+.dashboard-table td {
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid var(--carbon-border-subtle);
+  color: var(--carbon-text-primary);
+  font-size: 0.9375rem;
+}
+
+.dashboard-table tbody tr:hover {
+  background-color: var(--carbon-bg-secondary);
+}
+
+.dashboard-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* 仪表板响应式 */
+@media (max-width: 768px) {
+  .dashboard-section {
+    padding: 1rem;
+  }
+
+  .dashboard-metrics-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-charts-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-quick-actions {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-table-card {
+    overflow-x: auto;
+  }
+
+  .dashboard-table {
+    min-width: 600px;
+  }
+}

@@ -8,59 +8,67 @@ const HomePage = () => {
       description: '查看和管理所有员工信息',
       icon: Users,
       path: '/employees',
-      colorClass: 'blue',
+      colorClass: 'bg-blue-500',
     },
     {
       title: '系统设置',
       description: '配置系统参数和设置',
       icon: Settings,
       path: '/settings',
-      colorClass: 'gray',
+      colorClass: 'bg-gray-500',
     },
   ];
 
   return (
-    <section className="homepage-section carbon-bg-secondary">
-      <div className="homepage-container">
-        <div className="page-header carbon-bg-primary carbon-border-bottom">
-          <div className="header-content">
-            <div className="title-section carbon-flex carbon-items-center carbon-gap-04">
-              <BarChart3 className="page-icon carbon-text-interactive" size={32} />
-              <h1 className="carbon-type-h2 carbon-text-primary">员工管理系统</h1>
-            </div>
+    <div className="min-h-screen bg-gray-50">
+      <div className="page-header">
+        <div className="header-content">
+          <div className="title-section">
+            <BarChart3 className="page-icon" size={32} />
+            <h1>员工管理系统</h1>
           </div>
         </div>
+      </div>
 
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
         {/* 欢迎区域 */}
-        <div className="homepage-welcome carbon-bg-primary carbon-shadow carbon-radius-lg">
-          <h2 className="carbon-type-h2 carbon-text-primary">欢迎使用员工管理系统</h2>
-          <p className="carbon-type-body-02 carbon-text-secondary">高效管理员工信息，提升企业人力资源管理效率</p>
-          <div className="homepage-welcome-subtitle carbon-flex carbon-items-center carbon-gap-03">
-            <Clock size={16} />
-            <span className="carbon-type-body-01 carbon-text-tertiary">系统已正常运行</span>
+        <div className="bg-white shadow rounded-lg p-6 mb-8">
+          <h2 className="text-2xl font-bold text-gray-900 mb-2">
+            欢迎使用员工管理系统
+          </h2>
+          <p className="text-gray-600 mb-4">
+            高效管理员工信息，提升企业人力资源管理效率
+          </p>
+          <div className="flex items-center text-gray-500">
+            <Clock size={16} className="mr-2" />
+            <span className="text-sm">系统已正常运行</span>
           </div>
         </div>
 
         {/* 快速操作 */}
-        <div className="homepage-actions">
-          <h3 className="carbon-type-h3 carbon-text-primary">快速操作</h3>
-          <div className="quick-actions-grid carbon-grid carbon-gap-06">
+        <div className="bg-white shadow rounded-lg p-6 mb-8">
+          <h3 className="text-lg font-semibold text-gray-900 mb-4">
+            快速操作
+          </h3>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {quickActions.map((action) => {
               const IconComponent = action.icon;
               return (
                 <Link
                   key={action.path}
                   to={action.path}
-                  className="quick-action-card carbon-card carbon-card-interactive carbon-shadow-hover carbon-radius-md"
+                  className="flex items-start space-x-4 p-4 rounded-lg border border-gray-200 hover:border-blue-300 hover:bg-blue-50 transition-colors"
                 >
-                  <div className="carbon-flex carbon-items-start carbon-gap-05">
-                    <div className={`quick-action-icon-wrapper carbon-radius-md ${action.colorClass}`}>
-                      <IconComponent className="quick-action-icon carbon-text-inverse" size={24} />
-                    </div>
-                    <div className="quick-action-content">
-                      <h4 className="quick-action-title carbon-type-h4 carbon-text-primary">{action.title}</h4>
-                      <p className="quick-action-description carbon-type-body-01 carbon-text-secondary">{action.description}</p>
-                    </div>
+                  <div
+                    className={`${action.colorClass} rounded-lg p-3 text-white flex items-center justify-center`}
+                  >
+                    <IconComponent size={24} />
+                  </div>
+                  <div className="flex-1">
+                    <h4 className="text-lg font-semibold text-gray-900">
+                      {action.title}
+                    </h4>
+                    <p className="text-gray-600">{action.description}</p>
                   </div>
                 </Link>
               );
@@ -69,25 +77,27 @@ const HomePage = () => {
         </div>
 
         {/* 系统信息 */}
-        <div className="homepage-recent-activity carbon-bg-primary carbon-shadow carbon-radius-lg">
-          <h3 className="carbon-type-h3 carbon-text-primary">系统信息</h3>
-          <dl className="system-info-grid carbon-grid carbon-gap-05">
-            <div className="system-info-item carbon-bg-secondary carbon-radius-md">
-              <dt className="system-info-label carbon-type-label-01 carbon-text-tertiary">版本</dt>
-              <dd className="system-info-value carbon-type-h4 carbon-text-primary">v1.0.0</dd>
+        <div className="bg-white shadow rounded-lg p-6">
+          <h3 className="text-lg font-semibold text-gray-900 mb-4">
+            系统信息
+          </h3>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div className="bg-gray-50 rounded-lg p-4">
+              <p className="text-sm font-medium text-gray-600 mb-1">版本</p>
+              <p className="text-2xl font-bold text-gray-900">v1.0.0</p>
             </div>
-            <div className="system-info-item carbon-bg-secondary carbon-radius-md">
-              <dt className="system-info-label carbon-type-label-01 carbon-text-tertiary">部署环境</dt>
-              <dd className="system-info-value carbon-type-h4 carbon-text-primary">开发环境</dd>
+            <div className="bg-gray-50 rounded-lg p-4">
+              <p className="text-sm font-medium text-gray-600 mb-1">部署环境</p>
+              <p className="text-2xl font-bold text-gray-900">开发环境</p>
             </div>
-            <div className="system-info-item carbon-bg-secondary carbon-radius-md">
-              <dt className="system-info-label carbon-type-label-01 carbon-text-tertiary">技术栈</dt>
-              <dd className="system-info-value carbon-type-h4 carbon-text-primary">React + SpringBoot</dd>
+            <div className="bg-gray-50 rounded-lg p-4">
+              <p className="text-sm font-medium text-gray-600 mb-1">技术栈</p>
+              <p className="text-2xl font-bold text-gray-900">React + SpringBoot</p>
             </div>
-          </dl>
+          </div>
         </div>
       </div>
-    </section>
+    </div>
   );
 };
 

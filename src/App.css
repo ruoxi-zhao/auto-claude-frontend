@@ -1579,6 +1579,124 @@ body {
 }
 
 /* ============================================
+   快速操作卡片样式 - Quick Action Card Styles
+   ============================================ */
+
+/* 快速操作卡片主容器 */
+.quick-action-card {
+  display: block;
+  background-color: var(--carbon-bg-primary);
+  border: 1px solid var(--carbon-border-subtle);
+  border-radius: 8px;
+  padding: 1.5rem;
+  transition: box-shadow 0.15s ease;
+  text-decoration: none;
+}
+
+.quick-action-card:hover {
+  box-shadow: 0 2px 6px var(--carbon-shadow);
+  border-color: var(--carbon-interactive-primary);
+}
+
+/* 快速操作卡片图标区域 */
+.quick-action-icon-wrapper {
+  border-radius: 8px;
+  padding: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.quick-action-icon-wrapper.blue {
+  background-color: var(--carbon-bg-interactive);
+}
+
+.quick-action-icon-wrapper.gray {
+  background-color: var(--carbon-interactive-secondary);
+}
+
+/* 快速操作卡片图标 */
+.quick-action-icon {
+  color: var(--carbon-text-inverse);
+}
+
+/* 快速操作卡片内容 */
+.quick-action-content {
+  flex: 1;
+}
+
+/* 快速操作卡片标题 */
+.quick-action-title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--carbon-text-primary);
+  margin-bottom: 0.25rem;
+}
+
+/* 快速操作卡片描述 */
+.quick-action-description {
+  font-size: 0.9375rem;
+  color: var(--carbon-text-secondary);
+}
+
+/* 快速操作卡片网格 */
+.quick-actions-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+/* ============================================
+   系统信息卡片样式 - System Info Card Styles
+   ============================================ */
+
+/* 系统信息网格 */
+.system-info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+/* 系统信息项 */
+.system-info-item {
+  background-color: var(--carbon-bg-secondary);
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+/* 系统信息标签 */
+.system-info-label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--carbon-text-tertiary);
+  margin-bottom: 0.25rem;
+}
+
+/* 系统信息值 */
+.system-info-value {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--carbon-text-primary);
+}
+
+/* ============================================
+   首页欢迎区域增强样式
+   ============================================ */
+
+.homepage-welcome-subtitle {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  color: var(--carbon-text-tertiary);
+  margin-top: 1.5rem;
+}
+
+.homepage-welcome-subtitle svg {
+  flex-shrink: 0;
+}
+
+/* ============================================
    仪表板组件样式 - Dashboard Component Styles
    ============================================ */
 

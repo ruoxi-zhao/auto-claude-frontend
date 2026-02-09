@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Users, Settings, BarChart3, Clock } from 'lucide-react';
+import { Users, Settings, Clock } from 'lucide-react';
 
 const HomePage = () => {
   const quickActions = [

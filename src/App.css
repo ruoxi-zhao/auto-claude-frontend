@@ -1,5 +1,39 @@
 /* 员工管理系统样式 - Carbon Design 风格 */
 
+/* Carbon Design System Token 颜色变量 */
+:root {
+  /* 背景色 tokens */
+  --carbon-bg-primary: #ffffff;
+  --carbon-bg-secondary: #f4f4f4;
+  --carbon-bg-tertiary: #e0e0e0;
+  --carbon-bg-interactive: #0f62fe;
+
+  /* 文字颜色 tokens */
+  --carbon-text-primary: #161616;
+  --carbon-text-secondary: #525252;
+  --carbon-text-tertiary: #8d8d8d;
+  --carbon-text-placeholder: #a8a8a8;
+  --carbon-text-inverse: #ffffff;
+
+  /* 交互颜色 tokens */
+  --carbon-interactive-primary: #0f62fe;
+  --carbon-interactive-primary-hover: #0353e9;
+  --carbon-interactive-secondary: #393939;
+  --carbon-danger: #da1e28;
+  --carbon-danger-hover: #ba1b23;
+  --carbon-success: #198038;
+  --carbon-warning: #f1c21b;
+
+  /* 边框颜色 tokens */
+  --carbon-border-strong: #8d8d8d;
+  --carbon-border-subtle: #e0e0e0;
+  --carbon-border-interactive: #0f62fe;
+
+  /* 投影 tokens */
+  --carbon-shadow: rgba(0, 0, 0, 0.1);
+  --carbon-shadow-hover: rgba(0, 0, 0, 0.2);
+}
+
 /* 全局重置 */
 * {
   margin: 0;
@@ -12,6 +46,590 @@ body {
   background-color: #f4f4f4;
   color: #161616;
   line-height: 1.5;
+}
+
+/* Carbon Token 背景色 utility classes */
+.carbon-bg-primary {
+  background-color: var(--carbon-bg-primary);
+}
+
+.carbon-bg-secondary {
+  background-color: var(--carbon-bg-secondary);
+}
+
+.carbon-bg-tertiary {
+  background-color: var(--carbon-bg-tertiary);
+}
+
+.carbon-bg-interactive {
+  background-color: var(--carbon-bg-interactive);
+}
+
+.carbon-bg-success {
+  background-color: var(--carbon-success);
+}
+
+.carbon-bg-danger {
+  background-color: var(--carbon-danger);
+}
+
+.carbon-bg-warning {
+  background-color: var(--carbon-warning);
+}
+
+/* Carbon Token 文字颜色 utility classes */
+.carbon-text-primary {
+  color: var(--carbon-text-primary);
+}
+
+.carbon-text-secondary {
+  color: var(--carbon-text-secondary);
+}
+
+.carbon-text-tertiary {
+  color: var(--carbon-text-tertiary);
+}
+
+.carbon-text-placeholder {
+  color: var(--carbon-text-placeholder);
+}
+
+.carbon-text-interactive {
+  color: var(--carbon-interactive-primary);
+}
+
+.carbon-text-inverse {
+  color: var(--carbon-text-inverse);
+}
+
+.carbon-text-danger {
+  color: var(--carbon-danger);
+}
+
+.carbon-text-success {
+  color: var(--carbon-success);
+}
+
+/* Carbon Token 边框 utility classes */
+.carbon-border {
+  border: 1px solid var(--carbon-border-subtle);
+}
+
+.carbon-border-strong {
+  border: 1px solid var(--carbon-border-strong);
+}
+
+.carbon-border-interactive {
+  border: 1px solid var(--carbon-border-interactive);
+}
+
+.carbon-border-top {
+  border-top: 1px solid var(--carbon-border-subtle);
+}
+
+.carbon-border-bottom {
+  border-bottom: 1px solid var(--carbon-border-subtle);
+}
+
+/* Carbon Token 交互 utility classes */
+.carbon-interactive {
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.carbon-interactive:hover {
+  background-color: var(--carbon-bg-secondary);
+}
+
+/* Carbon Token 投影 utility classes */
+.carbon-shadow {
+  box-shadow: 0 1px 3px var(--carbon-shadow);
+}
+
+.carbon-shadow-hover:hover {
+  box-shadow: 0 2px 6px var(--carbon-shadow-hover);
+}
+
+.carbon-shadow-modal {
+  box-shadow: 0 5px 15px var(--carbon-shadow-hover);
+}
+
+/* Carbon Token 圆角 utility classes */
+.carbon-radius-sm {
+  border-radius: 4px;
+}
+
+.carbon-radius-md {
+  border-radius: 6px;
+}
+
+.carbon-radius-lg {
+  border-radius: 8px;
+}
+
+.carbon-radius-full {
+  border-radius: 9999px;
+}
+
+/* Carbon Token 间距 utility classes */
+.carbon-spacing-01 {
+  padding: 0.125rem;
+}
+
+.carbon-spacing-02 {
+  padding: 0.25rem;
+}
+
+.carbon-spacing-03 {
+  padding: 0.5rem;
+}
+
+.carbon-spacing-04 {
+  padding: 0.75rem;
+}
+
+.carbon-spacing-05 {
+  padding: 1rem;
+}
+
+.carbon-spacing-06 {
+  padding: 1.5rem;
+}
+
+.carbon-spacing-07 {
+  padding: 2rem;
+}
+
+/* Carbon Token 字号 utility classes */
+.carbon-type-h1 {
+  font-size: 2.25rem;
+  font-weight: 300;
+  line-height: 1.25;
+}
+
+.carbon-type-h2 {
+  font-size: 1.75rem;
+  font-weight: 400;
+  line-height: 1.29;
+}
+
+.carbon-type-h3 {
+  font-size: 1.5rem;
+  font-weight: 400;
+  line-height: 1.33;
+}
+
+.carbon-type-h4 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.carbon-type-body-01 {
+  font-size: 0.875rem;
+  line-height: 1.43;
+}
+
+.carbon-type-body-02 {
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.carbon-type-label-01 {
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1.34;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Carbon Token Flexbox utility classes */
+.carbon-flex {
+  display: flex;
+}
+
+.carbon-flex-col {
+  flex-direction: column;
+}
+
+.carbon-flex-wrap {
+  flex-wrap: wrap;
+}
+
+.carbon-items-center {
+  align-items: center;
+}
+
+.carbon-items-start {
+  align-items: flex-start;
+}
+
+.carbon-items-end {
+  align-items: flex-end;
+}
+
+.carbon-justify-center {
+  justify-content: center;
+}
+
+.carbon-justify-between {
+  justify-content: space-between;
+}
+
+.carbon-justify-end {
+  justify-content: flex-end;
+}
+
+.carbon-gap-01 {
+  gap: 0.125rem;
+}
+
+.carbon-gap-02 {
+  gap: 0.25rem;
+}
+
+.carbon-gap-03 {
+  gap: 0.5rem;
+}
+
+.carbon-gap-04 {
+  gap: 0.75rem;
+}
+
+.carbon-gap-05 {
+  gap: 1rem;
+}
+
+.carbon-gap-06 {
+  gap: 1.5rem;
+}
+
+/* Carbon Token Grid utility classes */
+.carbon-grid {
+  display: grid;
+}
+
+.carbon-grid-cols-auto-fill {
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+}
+
+.carbon-grid-cols-auto-fill-lg {
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+}
+
+/* Carbon Token 按钮基类 */
+.carbon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 4px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.15s ease;
+}
+
+.carbon-btn:disabled {
+  background-color: #c6c6c6;
+  cursor: not-allowed;
+}
+
+/* Carbon Token 按钮变体 */
+.carbon-btn-primary {
+  background-color: var(--carbon-interactive-primary);
+  color: var(--carbon-text-inverse);
+}
+
+.carbon-btn-primary:hover:not(:disabled) {
+  background-color: var(--carbon-interactive-primary-hover);
+}
+
+.carbon-btn-secondary {
+  background-color: var(--carbon-bg-primary);
+  color: var(--carbon-text-primary);
+  border: 1px solid var(--carbon-border-strong);
+}
+
+.carbon-btn-secondary:hover:not(:disabled) {
+  background-color: var(--carbon-bg-secondary);
+}
+
+.carbon-btn-danger {
+  background-color: var(--carbon-bg-primary);
+  color: var(--carbon-danger);
+  border: 1px solid var(--carbon-danger);
+}
+
+.carbon-btn-danger:hover:not(:disabled) {
+  background-color: var(--carbon-danger);
+  color: var(--carbon-text-inverse);
+}
+
+/* Carbon Token 表单输入 utility classes */
+.carbon-input {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--carbon-border-strong);
+  border-radius: 4px;
+  font-size: 0.875rem;
+  background-color: var(--carbon-bg-primary);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.carbon-input:focus {
+  outline: none;
+  border-color: var(--carbon-interactive-primary);
+  box-shadow: 0 0 0 2px #dde1e6;
+}
+
+.carbon-input-error {
+  border-color: var(--carbon-danger);
+}
+
+.carbon-input-error:focus {
+  box-shadow: 0 0 0 2px rgba(218, 30, 40, 0.2);
+}
+
+.carbon-select {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--carbon-border-strong);
+  border-radius: 4px;
+  font-size: 0.875rem;
+  background-color: var(--carbon-bg-primary);
+  cursor: pointer;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.carbon-select:focus {
+  outline: none;
+  border-color: var(--carbon-interactive-primary);
+  box-shadow: 0 0 0 2px #dde1e6;
+}
+
+/* Carbon Token 标签 utility classes */
+.carbon-label {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.carbon-label-gray {
+  background-color: var(--carbon-bg-secondary);
+  color: var(--carbon-text-secondary);
+}
+
+.carbon-label-blue {
+  background-color: #dde1e6;
+  color: var(--carbon-interactive-primary);
+}
+
+.carbon-label-red {
+  background-color: #ffd7d9;
+  color: var(--carbon-danger);
+}
+
+.carbon-label-green {
+  background-color: #a7f0ba;
+  color: var(--carbon-success);
+}
+
+/* Carbon Token 头像 utility classes */
+.carbon-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: var(--carbon-bg-tertiary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--carbon-interactive-primary);
+  flex-shrink: 0;
+}
+
+.carbon-avatar-sm {
+  width: 32px;
+  height: 32px;
+  font-size: 0.75rem;
+}
+
+.carbon-avatar-lg {
+  width: 48px;
+  height: 48px;
+  font-size: 1rem;
+}
+
+.carbon-avatar-xl {
+  width: 64px;
+  height: 64px;
+  font-size: 1.25rem;
+}
+
+/* Carbon Token 图标按钮 utility classes */
+.carbon-icon-btn {
+  width: 32px;
+  height: 32px;
+  border: none;
+  background: none;
+  border-radius: 4px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--carbon-text-tertiary);
+  transition: all 0.15s ease;
+}
+
+.carbon-icon-btn:hover {
+  background-color: var(--carbon-bg-tertiary);
+  color: var(--carbon-text-primary);
+}
+
+.carbon-icon-btn-sm {
+  width: 24px;
+  height: 24px;
+  font-size: 0.875rem;
+}
+
+.carbon-icon-btn-lg {
+  width: 40px;
+  height: 40px;
+  font-size: 1.25rem;
+}
+
+/* Carbon Token 表格 utility classes */
+.carbon-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--carbon-bg-primary);
+}
+
+.carbon-table thead {
+  background-color: var(--carbon-bg-secondary);
+}
+
+.carbon-table th {
+  padding: 1rem 1.25rem;
+  text-align: left;
+  font-weight: 600;
+  color: var(--carbon-text-primary);
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 2px solid var(--carbon-border-subtle);
+}
+
+.carbon-table td {
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid var(--carbon-border-subtle);
+  color: var(--carbon-text-primary);
+  font-size: 0.9375rem;
+}
+
+.carbon-table tbody tr:hover {
+  background-color: var(--carbon-bg-secondary);
+}
+
+.carbon-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* Carbon Token 卡片 utility classes */
+.carbon-card {
+  background-color: var(--carbon-bg-primary);
+  border: 1px solid var(--carbon-border-subtle);
+  border-radius: 6px;
+  padding: 1.5rem;
+  transition: box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.carbon-card:hover {
+  box-shadow: 0 2px 6px var(--carbon-shadow);
+  border-color: var(--carbon-interactive-primary);
+}
+
+.carbon-card-interactive {
+  cursor: pointer;
+}
+
+/* Carbon Token 模态框 utility classes */
+.carbon-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 2rem;
+}
+
+.carbon-modal {
+  background-color: var(--carbon-bg-primary);
+  border-radius: 6px;
+  max-width: 800px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 5px 15px var(--carbon-shadow-hover);
+}
+
+.carbon-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem;
+  border-bottom: 1px solid var(--carbon-border-subtle);
+}
+
+.carbon-modal-header h2 {
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: var(--carbon-text-primary);
+}
+
+.carbon-modal-body {
+  padding: 1.5rem;
+}
+
+.carbon-modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  padding: 1.5rem;
+  border-top: 1px solid var(--carbon-border-subtle);
+}
+
+/* Carbon Token 滚动区域 utility classes */
+.carbon-scroll {
+  overflow-y: auto;
+}
+
+.carbon-scroll::-webkit-scrollbar {
+  width: 8px;
+}
+
+.carbon-scroll::-webkit-scrollbar-track {
+  background: var(--carbon-bg-secondary);
+}
+
+.carbon-scroll::-webkit-scrollbar-thumb {
+  background: var(--carbon-border-strong);
+  border-radius: 4px;
+}
+
+.carbon-scroll::-webkit-scrollbar-thumb:hover {
+  background: var(--carbon-text-secondary);
 }
 
 /* 主应用布局 */

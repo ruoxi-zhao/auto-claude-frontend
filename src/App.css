@@ -369,6 +369,17 @@ body {
   color: var(--carbon-text-inverse);
 }
 
+/* Carbon Token 按钮尺寸 */
+.carbon-btn-sm {
+  padding: 0.375rem 0.75rem;
+  font-size: 0.75rem;
+}
+
+.carbon-btn-lg {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+}
+
 /* Carbon Token 表单输入 utility classes */
 .carbon-input {
   width: 100%;
@@ -2031,6 +2042,13 @@ body {
   font-size: 0.875rem;
   font-weight: 500;
   color: var(--carbon-text-primary);
+}
+
+/* 快速操作网格 */
+.dashboard-quick-actions-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 1rem;
 }
 
 /* 仪表板表格区域 */

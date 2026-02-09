@@ -26,10 +26,10 @@ const Dashboard = () => {
   ];
 
   return (
-    <div className="dashboard-section">
+    <div className="dashboard-section carbon-bg-secondary">
       <div className="dashboard-container">
         <div className="dashboard-header">
-          <h1>仪表板</h1>
+          <h1 className="carbon-type-h2 carbon-text-primary">仪表板</h1>
         </div>
 
         {/* 统计卡片 */}
@@ -39,17 +39,17 @@ const Dashboard = () => {
             return (
               <div
                 key={stat.title}
-                className="dashboard-metric"
+                className="dashboard-metric carbon-card"
               >
-                <div className="dashboard-metric-header">
+                <div className="dashboard-metric-header carbon-flex carbon-justify-between carbon-items-start">
                   <div className="flex-1">
-                    <p className="dashboard-metric-label">
+                    <p className="dashboard-metric-label carbon-type-body-01 carbon-text-secondary">
                       {stat.title}
                     </p>
-                    <p className="dashboard-metric-value">
+                    <p className="dashboard-metric-value carbon-type-h1">
                       {stat.value}
                     </p>
-                    <p className="carbon-text-tertiary carbon-type-label-01">
+                    <p className="carbon-text-tertiary carbon-type-label-01 carbon-spacing-02">
                       <span className={`dashboard-metric-trend ${stat.change.startsWith('+') ? 'up' : 'down'}`}>
                         {stat.change}
                       </span>{' '}
@@ -66,46 +66,46 @@ const Dashboard = () => {
         </div>
 
         {/* 图表区域 */}
-        <div className="dashboard-chart-card">
-          <div className="dashboard-chart-header">
-            <h3>员工统计图表</h3>
+        <div className="dashboard-chart-card carbon-card carbon-spacing-05">
+          <div className="dashboard-chart-header carbon-flex carbon-justify-between carbon-items-center carbon-border-bottom carbon-spacing-04">
+            <h3 className="carbon-type-h4 carbon-text-primary">员工统计图表</h3>
           </div>
-          <div className="carbon-flex carbon-items-center carbon-justify-center carbon-bg-secondary carbon-radius-md">
-            <p className="carbon-text-tertiary">图表组件待开发</p>
+          <div className="carbon-flex carbon-items-center carbon-justify-center carbon-bg-secondary carbon-radius-md carbon-spacing-06" style={{ minHeight: '200px' }}>
+            <p className="carbon-text-tertiary carbon-type-body-01">图表组件待开发</p>
           </div>
         </div>
 
         {/* 最近活动 */}
-        <div className="dashboard-activity-section">
-          <div className="dashboard-activity-header">
-            <h3>最近活动</h3>
+        <div className="dashboard-activity-section carbon-card carbon-spacing-05">
+          <div className="dashboard-activity-header carbon-flex carbon-justify-between carbon-items-center carbon-border-bottom carbon-spacing-04">
+            <h3 className="carbon-type-h4 carbon-text-primary">最近活动</h3>
           </div>
-          <div className="dashboard-activity-list">
-            <div className="dashboard-activity-item">
-              <div className="dashboard-activity-avatar">
+          <div className="dashboard-activity-list carbon-flex carbon-flex-col carbon-gap-03">
+            <div className="dashboard-activity-item carbon-flex carbon-items-center carbon-gap-03 carbon-interactive carbon-radius-md">
+              <div className="dashboard-activity-avatar carbon-avatar carbon-avatar-sm">
                 <Users size={16} />
               </div>
               <div className="dashboard-activity-content">
-                <p>新员工入职</p>
-                <span>张三 于 2小时前加入公司</span>
+                <p className="carbon-type-body-01 carbon-text-primary">新员工入职</p>
+                <span className="carbon-type-label-01 carbon-text-tertiary">张三 于 2小时前加入公司</span>
               </div>
             </div>
-            <div className="dashboard-activity-item">
-              <div className="dashboard-activity-avatar">
+            <div className="dashboard-activity-item carbon-flex carbon-items-center carbon-gap-03 carbon-interactive carbon-radius-md">
+              <div className="dashboard-activity-avatar carbon-avatar carbon-avatar-sm">
                 <UserCheck size={16} />
               </div>
               <div className="dashboard-activity-content">
-                <p>员工信息更新</p>
-                <span>李四 更新了个人信息</span>
+                <p className="carbon-type-body-01 carbon-text-primary">员工信息更新</p>
+                <span className="carbon-type-label-01 carbon-text-tertiary">李四 更新了个人信息</span>
               </div>
             </div>
-            <div className="dashboard-activity-item">
-              <div className="dashboard-activity-avatar">
+            <div className="dashboard-activity-item carbon-flex carbon-items-center carbon-gap-03 carbon-interactive carbon-radius-md">
+              <div className="dashboard-activity-avatar carbon-avatar carbon-avatar-sm">
                 <BarChart3 size={16} />
               </div>
               <div className="dashboard-activity-content">
-                <p>报告生成</p>
-                <span>月度员工报告已生成</span>
+                <p className="carbon-type-body-01 carbon-text-primary">报告生成</p>
+                <span className="carbon-type-label-01 carbon-text-tertiary">月度员工报告已生成</span>
               </div>
             </div>
           </div>
